@@ -43,8 +43,8 @@ Building block metadata provides context information about the item in the build
 | `link` | Single URL to a website or external documentation page. |
 | `links` | Array of `{ title, href, rel?, notes? }` link objects for richer link sets. |
 | `tags` | Array of free-text strings for categorization and search. |
-| `group` | A short identifier to visually group related Building Blocks in the register. |
-| `highlighted` | Boolean. Marks this Building Block as featured in the register's entry page. |
+| `group` | A short identifier to visually group related Building Blocks in the register. The viewer uses it to organize its side bar and as a Building Blocks list filter. |
+| `highlighted` | Boolean. Marks this Building Block as featured in the register. The viewer lists featured Building Blocks in its side bar and marks them in the Building Blocks list; if a register has none, its side bar lists all Building Blocks. |
 | `license` | `{ name?, url? }` object (at least one of the two required), or a plain string as shorthand for `{ name: <string> }`. Overrides the register-wide license declared in [`bblocks-config.yaml`](postprocessing.md), if any. |
 
 ### Lifecycle and relationships

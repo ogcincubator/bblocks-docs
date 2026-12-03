@@ -29,7 +29,9 @@ The side bar contains:
    Building Block's *Examples* tab they list its examples; on the *Transforms* tab, its transforms.
 3. **Highlighted Building Blocks**: the Building Blocks that the register's publisher wants to showcase,
    grouped by theme, for quick access. (Publishers can mark Building Blocks with the
-   [`highlighted`](../create/metadata.md) property.)
+   [`highlighted`](../create/metadata.md) property; in registers where none is marked, all Building
+   Blocks are listed here.) Long groups show their first few Building Blocks followed by a *more* entry,
+   which either expands the group or opens the Building Blocks list filtered to it.
 
 The **home page** is the register's presentation card: description, links to its validation report and
 repository, the address of its machine-readable `register.json`, and the list of other registers it
@@ -42,14 +44,16 @@ imports (each one gets its own color, which you will see again in the Building B
 ![The Building Blocks list, with the filters and view modes numbered](../assets/viewer/list.png)
 
 1. **Filters**: narrow the list down by name or identifier, status (with a shortcut for showing only stable
-   Building Blocks), item class (schema, model, API...), and tags. If the viewer shows several registers, you can
-   also filter by register. *Reset* clears all filters.
+   Building Blocks), item class (schema, model, API...), group, and tags. If the viewer shows several registers,
+   you can also filter by register. *Reset* clears all filters.
 2. **View modes**: the same filtered selection can be displayed in three ways. Your choice is remembered
    for the next time you visit.
+   * **Tree** (the default): the Building Blocks organized by the dot-separated hierarchy of their
+     identifiers, which is handy to see how a register is structured and to find related blocks together.
+     Highlighted Building Blocks are marked with a star. On small screens, the hierarchy is shown as one
+     section per package instead.
    * **List**: one card per Building Block, with its name, identifier, description, status, register and
      type. Highlighted Building Blocks are shown first.
-   * **Tree**: the Building Blocks organized by the dot-separated hierarchy of their identifiers, which is
-     handy to see how a register is structured and to find related blocks together.
    * **Graph**: the dependencies between Building Blocks drawn as a diagram. Click on any node to open that
      Building Block.
 
